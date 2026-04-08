@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# Playwright
+test-results/
+playwright-report/
+trace.zip
+
+# OS
+.DS_Store
+Thumbs.db
